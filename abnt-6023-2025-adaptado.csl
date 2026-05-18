@@ -169,7 +169,7 @@
       <!-- Webpage: título em negrito independentemente de haver autoria.
            Deve vir ANTES do bloco match="none" para não ser interceptado. -->
       <if type="webpage post-weblog" match="any">
-        <text variable="title" font-weight="bold"/>
+        <text variable="title"/>
       </if>
       <else-if variable="author editor translator" match="none">
         <!-- Sem autoria (outros tipos): entrada pelo título, sem destaque (ABNT 6023) -->
@@ -503,7 +503,7 @@
         <else-if type="webpage post-weblog" match="any">
           <group>
             <text macro="author" suffix=". "/>
-            <text macro="title" suffix=". "/>
+            <text variable="title" font-weight="bold" suffix=". "/>
             <text variable="version" prefix="Versão " suffix=". "/>
             <text macro="genre" suffix=". "/>
             <text macro="access" suffix=""/>
